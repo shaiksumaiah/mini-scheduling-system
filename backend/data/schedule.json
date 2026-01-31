@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1769878476,
+    "employeeId": 3,
+    "employeeName": "Charlie Brown",
+    "role": "Supervisor",
+    "jobId": 1,
+    "jobName": "Morning Shift",
+    "startTime": "08:00",
+    "endTime": "12:00"
+  },
+  {
+    "id": 1769878490,
+    "employeeId": 5,
+    "employeeName": "Edward Norton",
+    "role": "LCT",
+    "jobId": 1,
+    "jobName": "Morning Shift",
+    "startTime": "08:00",
+    "endTime": "12:00"
+  },
+  {
+    "id": 1769878536,
+    "employeeId": 1,
+    "employeeName": "Alice Johnson",
+    "role": "TCP",
+    "jobId": 4,
+    "jobName": "Full Day A",
+    "startTime": "09:00",
+    "endTime": "17:00"
+  }
+]

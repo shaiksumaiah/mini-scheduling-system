@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Morning Shift",
+        "startTime": "08:00",
+        "endTime": "12:00"
+    },
+    {
+        "id": 2,
+        "name": "Afternoon Shift",
+        "startTime": "13:00",
+        "endTime": "17:00"
+    },
+    {
+        "id": 3,
+        "name": "Evening Shift",
+        "startTime": "18:00",
+        "endTime": "22:00"
+    },
+    {
+        "id": 4,
+        "name": "Full Day A",
+        "startTime": "09:00",
+        "endTime": "17:00"
+    },
+    {
+        "id": 5,
+        "name": "Lunch Coverage",
+        "startTime": "11:30",
+        "endTime": "13:30"
+    }
+]

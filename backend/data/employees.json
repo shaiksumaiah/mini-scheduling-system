@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Alice Johnson", "role": "TCP", "availability": true },
+  { "id": 2, "name": "Bob Smith", "role": "LCT", "availability": true },
+  { "id": 3, "name": "Charlie Brown", "role": "Supervisor", "availability": true },
+  { "id": 4, "name": "Diana Ross", "role": "TCP", "availability": false },
+  { "id": 5, "name": "Edward Norton", "role": "LCT", "availability": true }
+]
