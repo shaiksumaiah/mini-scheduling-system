@@ -2,6 +2,10 @@
 
 A small scheduling application where employees can be assigned to different jobs based on their role, availability, and time slot compatibility.
 
+## Project Links
+- **GitHub Repository**: [https://github.com/shaiksumaiah/mini-scheduling-system](https://github.com/shaiksumaiah/mini-scheduling-system)
+- **Demo Video**: [Google Drive Link](https://drive.google.com/file/d/1Bu-82pS-8L6xqo0PBLSodDNrxrKm4xPy/view?usp=sharing)
+
 ## Tech Stack
 - **Backend:** Flask
 - **Frontend:** React (Vite)
